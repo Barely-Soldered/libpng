@@ -1,3 +1,7 @@
+MODIFIED COPY
+
+This is a modified copy of libpng 1.6.58, maintained by Barely Soldered at https://github.com/Barely-Soldered/libpng (tag v1.6.58-bs.1) for its own projects: rebuilt for meson alone, with platforms and components it does not use removed and the tree restructured. It is not the original software, which is at https://github.com/pnggroup/libpng. The licence is unchanged; see LICENSE.
+
 README for libpng version 1.6.58
 ================================
 
